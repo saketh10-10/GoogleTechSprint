@@ -241,10 +241,3 @@ This project is licensed under the MIT License.
 - Icons from [Lucide](https://lucide.dev/)
 - Backend powered by [Firebase](https://firebase.google.com/)
 
-## 📧 Contact
-
-For questions or support, please open an issue or contact the maintainers.
-
----
-
-**Made with ❤️ for educational institutions**
